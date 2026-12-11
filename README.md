@@ -17,19 +17,15 @@
     <p>⚡ Fun fact <b>Game like 《War Thunder》or Drone FPV</b></p>
 </div>
 <div>
-<p>
-    <a href="mailto:anglebanghua@gmail.com">
-        <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-</p>
-<p>    
-<a href="https://ghfind.com/u/code2tan">
-        <img src="https://ghfind.com/api/badge/code2tan" alt="GitHub Roast 评分徽章" />
-    </a>
-</p>
+<a href="https://ghfind.com/u/codytonn?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/codytonn?theme=dark&lang=zh" />
+    <img src="https://ghfind.com/api/card/mini/codytonn?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
+  </picture>
+</a>
 </div>
 <hr />
-<h2>⚒️ Technology Stack</h2>
+<!-- <h2>⚒️ Technology Stack</h2>
 <div align="center" style="font-size: 24;">
     <picture>
         <source media="(prefers-color-scheme: dark)"
@@ -39,7 +35,7 @@
         <img alt="technology-stack" src="">
     </picture>
 </div>
-<hr />
+<hr /> 
 <h2>⚡ Stats</h2>
 <br>
 <p align="center">
@@ -50,4 +46,4 @@
             srcset="https://raw.githubusercontent.com/code2tan/code2tan/github-breakout/images/breakout-light.svg" />
         <img alt="github breakout game" src="" width="800"/>
     </picture>
-</p>
+</p>-->
